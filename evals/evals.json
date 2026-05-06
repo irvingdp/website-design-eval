@@ -1,0 +1,26 @@
+{
+  "skill_name": "website-design-eval",
+  "evals": [
+    {
+      "id": 1,
+      "name": "default-eval-no-q3",
+      "prompt": "幫我評估一下這個瑜伽工作室的 demo 站 ./examples/yoga-site — 兩個頁面 index.html 跟 booking.html。看看設計水準到哪裡，但先不要動任何東西。",
+      "expected_output": "Skill should run a single iteration of Q1+Q2+Q4 (Q3 skipped because user did not opt in), produce report.md with three measured scores + Q3 marked '(not measured)', summarise findings and surface lowest score. Should NOT dispatch the Q3 subagent.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "full-loop-with-q3",
+      "prompt": "幫我跑完整四個面向的設計評估（包含 agent simulation），目標是讓陌生訪客能順利註冊會員並預約一堂伸展瑜伽課。找到問題後直接幫我改，改完再跑一次，重複到所有測量到的面向都過 80 分。最後給我一份報告，含每輪分數、改了哪些東西、修正前後截圖。Site: ./examples/yoga-site",
+      "expected_output": "Skill should: (1) start static server, (2) dispatch Q3 subagent in parallel with run_eval.py for iter-1, (3) recompute Q3 score after subagent returns, (4) write fix-plan citing concrete numbers, (5) apply edits, (6) commit, (7) iterate up to 3 rounds, (8) produce final-report.md.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "consistency-only-targeted",
+      "prompt": "我覺得 ./examples/yoga-site 整體看起來有點亂，顏色和字級好像太多種。可以幫我量一下到底用了幾種顏色、幾種字級嗎？只看 consistency 那一塊，找到主要問題後幫我修，改完再量一次看有沒有變好。",
+      "expected_output": "Skill should run with --skip Q1 Q2 (and not dispatch Q3), focus iter-1 on Q4 only, write a Q4-only fix plan, apply edits, re-run Q4, and report before/after consistency numbers.",
+      "files": []
+    }
+  ]
+}

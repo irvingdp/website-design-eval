@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Local eval workspaces (artefacts from running the skill)
+.design-eval/

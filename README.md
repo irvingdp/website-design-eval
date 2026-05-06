@@ -17,10 +17,10 @@ By default the skill runs Q1+Q2+Q4 (the cheap, automated dimensions). **Q3 is op
 
 ## Installation
 
-This skill is meant to live at `~/.claude/skills/website-design-eval/`. Clone or copy it there, then run setup:
+This skill is meant to live at `~/.claude/skills/website-design-eval/`. Clone there, then run setup:
 
 ```sh
-git clone <this-repo> ~/.claude/skills/website-design-eval
+git clone https://github.com/irvingdp/website-design-eval.git ~/.claude/skills/website-design-eval
 bash ~/.claude/skills/website-design-eval/scripts/setup.sh
 ```
 
